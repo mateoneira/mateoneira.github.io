@@ -1,5 +1,8 @@
 ---
 layout: default
+title: "So What Exactly Is a World Model?"
+description: "What a world model is, where the idea came from, how labs like DeepMind, Meta and World Labs approach it in 2026, and why it matters."
+image: /assets/world_model_representation.png
 permalink: /world-models/
 excerpt: "World models are everywhere in 2026. Every lab has one. But what exactly is a world model, where did the idea come from, how are different groups approaching the problem, and why should anyone care?"
 ---

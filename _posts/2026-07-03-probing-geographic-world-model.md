@@ -1,5 +1,8 @@
 ---
 layout: default
+title: "Probing the Geographic World Model of Llama-3.1-8B"
+description: "Linear probes recover a map of the world from Llama-3.1-8B's residual stream: 750 km median error for world cities, 4.4 km for London neighbourhoods."
+image: /assets/geollm_world_map.png
 permalink: /probing-geographic-world-model/
 excerpt: "Linear probes on Llama-3.1-8B recover a recognisable map of the world from the model's residual stream with median error 750 km for world cities from the name alone, 4.4 km for London neighbourhoods. The error structure is measurable but mostly idiosyncratic: name ambiguity is the largest single predictor and dominates the tails, while direct coverage measures like Wikipedia article length and cross-language name counts don't help with prediction."
 ---

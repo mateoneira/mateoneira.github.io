@@ -1,5 +1,7 @@
 ---
 layout: default
+title: "Spatial Interaction Models"
+description: "An interactive introduction to spatial interaction models: gravity and entropy-maximising formulations for predicting mobility flows in cities."
 permalink: /spatial-interaction-models/
 excerpt: An in-depth exploration of spatial interaction models, covering their theoretical foundations, mathematical formulation, and practical applications in urban planning. This article includes interactive visualizations to build intuition about how these models predict human mobility patterns in cities.
 ---

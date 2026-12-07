@@ -1,5 +1,7 @@
 ---
 layout: default
+title: "The Alpha-Blending Problem: Semantic Segmentation in 3D Gaussian Splatting"
+description: "Why semantic 3D Gaussian Splatting is hard: alpha-blending ambiguity at object boundaries, and the three paradigms emerging from CVPR, ECCV and ICCV 2024-25."
 permalink: /the-alpha-blending-problem/
 excerpt: 3D Gaussian Splatting achieves real-time novel view synthesis by representing scenes as millions of alpha-blended ellipsoids. Making this representation semantically meaningful turns out to be surprisingly hard. This post surveys the core technical challenge, the alpha-blending problem, and the three paradigms that have emerged to address it across the CVPR, ECCV, and ICCV 2024–25 literature.
 ---

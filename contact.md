@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Contact
+description: "How to get in touch with Mateo Neira: email, LinkedIn, GitHub and X."
 permalink: /Contact/
 ---
 

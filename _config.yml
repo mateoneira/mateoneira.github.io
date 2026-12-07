@@ -21,6 +21,22 @@ baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://mateoneira.com" # the base hostname & protocol for your site, e.g. https://example.com
 twitter_username: mateoneira
 github_username:  mateoneira
+lang: en
+author:
+  name: Mateo Neira
+  twitter: mateoneira
+logo: /assets/logo.png
+
+# jekyll-seo-tag
+twitter:
+  username: mateoneira
+  card: summary_large_image
+social:
+  name: Mateo Neira
+  links:
+    - https://github.com/mateoneira
+    - https://www.linkedin.com/in/mateoneira
+    - https://x.com/mateoneira
 
 # Build settings
 markdown: kramdown
@@ -35,6 +51,12 @@ header_pages:
 theme: minima
 plugins:
   - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
 exclude:
   - Gemfile
   - Gemfile.lock
+  - vendor
+  - .bundle
+  - .claude
+  - .github

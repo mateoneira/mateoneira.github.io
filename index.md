@@ -1,5 +1,6 @@
 ---
 layout: home
+description: "Mateo Neira, PhD: Senior ML Engineer building ML systems for 3D city-scale reconstruction. Writing on graph learning, world models and network science."
 ---
 
 Hi, I’m Mateo.

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Publications
+description: "Peer-reviewed publications and preprints by Mateo Neira on graph representation learning, urban segregation and spatial networks."
 permalink: /publications/
 ---
 
