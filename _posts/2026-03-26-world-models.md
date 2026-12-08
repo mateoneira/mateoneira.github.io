@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title: "So What Exactly Is a World Model?"
 description: "What a world model is, where the idea came from, how labs like DeepMind, Meta and World Labs approach it in 2026, and why it matters."
 image: /assets/world_model_representation.png
@@ -7,7 +7,6 @@ permalink: /world-models/
 excerpt: "World models are everywhere in 2026. Every lab has one. But what exactly is a world model, where did the idea come from, how are different groups approaching the problem, and why should anyone care?"
 ---
 
-<h2><b>So What Exactly Is a World Model?</b></h2>
 
 World models seem to be all the rage right now. Every time I go on X, every other post is about a new world model release. Many of the big labs have some version of a World Model. DeepMind, for example, has Genie 3. Meta has V-JEPA 2. World Labs has Marble. Verses AI has Axiom (this last one is interesting because they depart from traditional approaches, I'll touch on this later).
 
@@ -20,7 +19,7 @@ The last few months I've been deep in the weeds in generative AI for 3D generati
 A world model is a system that learns an internal representation of an environment and can predict how that environment will change given some set of actions or conditions.
 
 <figure>
-  <img src="/assets/world_model_prob.png" alt="World model problem formulation">
+  <img src="/assets/world_model_prob.webp" width="672" height="289" decoding="async" alt="World model problem formulation">
   <figcaption>The world model problem: predict the probability of the next state given the current state and action.</figcaption>
 </figure>
 
@@ -33,7 +32,7 @@ To understand why this is necessary let's look only at visual information for a 
 This feature of the brain also lets us plan/simulate possible futures. Even when we try not to, our minds are constantly playing out scenarios (the ones we don't like we usually call intrusive thoughts). 
 
 <figure>
-  <img src="/assets/observe_predict_act_loop.png" alt="Observe-Predict-Act loop">
+  <img src="/assets/observe_predict_act_loop.webp" width="1218" height="463" loading="lazy" decoding="async" alt="Observe-Predict-Act loop">
   <figcaption>The core loop of a world model: observe the environment, predict what happens next, and act accordingly.</figcaption>
 </figure>
 
@@ -46,7 +45,7 @@ The difference is that we are trying to get machines to do this from data, at sc
 World models are not exactly new. In 1990, in a paper titled [Making the World Differentiable](https://people.idsia.ch/~juergen/FKI-126-90_%28revised%29bw_ocr.pdf), Jürgen Schmidhuber proposed training a recurrent neural network to act as a differentiable model of the environment (essentially a world model). A separate controller network can then plan ahead by doing gradient descent through this world model, rather than reacting directly to inputs. In 2018 these ideas were finally able to come to fruition. In the [2018 World Models paper](https://arxiv.org/pdf/1803.10122) by David Ha and Jürgen Schmidhuber, they were able to bring the 1990 ideas to life. The world model is trained in an unsupervised manner to learn a compressed spatial and temporal representation of the environment. By using features extracted from the world model as inputs to an agent, a very compact and simple policy can be used to solve downstream tasks.
 
 <figure>
-  <img src="/assets/world_model_Schmidhuber.png" alt="Schmidhuber's world model architecture">
+  <img src="/assets/world_model_Schmidhuber.webp" width="1344" height="660" loading="lazy" decoding="async" alt="Schmidhuber's world model architecture">
   <figcaption>Schmidhuber's world model architecture: a Vision module (VAE) encodes observations into latent vectors, a Memory module (MDN-RNN) predicts future states, and a Controller selects actions.</figcaption>
 </figure>
 
@@ -87,7 +86,7 @@ Every world model makes different architectural decisions that determine what it
 Deciding on the state representation is one of the most important choices as it determines what information makes it through compression and defines what can be extracted from the model.
 
 <figure>
-  <img src="/assets/world_model_representation.png" alt="World model representation taxonomy">
+  <img src="/assets/world_model_representation.webp" width="1600" height="621" loading="lazy" decoding="async" alt="World model representation taxonomy">
   <figcaption>Taxonomy of world model representations: from compressed/implicit latent representations (continuous latents, discrete tokens, diffusion latents) to geometric/explicit ones (occupancy voxels, 3D Gaussians), organized by scene-wide vs. object-centric granularity.</figcaption>
 </figure>
 

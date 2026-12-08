@@ -2,6 +2,7 @@
 <html lang="{{ page.lang | default: site.lang | default: "en" }}">
 
 {% include head.html %}
+{% if page.math %}
 <script>
   window.MathJax = {
     tex: {
@@ -12,6 +13,7 @@
   };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js" crossorigin="anonymous" async></script>
+{% endif %}
 
 <body>
 

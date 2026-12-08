@@ -1,12 +1,12 @@
 ---
-layout: default
+layout: post
 title: "Spatial Interaction Models"
+heading: "The Art and Science of Estimating Mobility Flows"
 description: "An interactive introduction to spatial interaction models: gravity and entropy-maximising formulations for predicting mobility flows in cities."
 permalink: /spatial-interaction-models/
 excerpt: An in-depth exploration of spatial interaction models, covering their theoretical foundations, mathematical formulation, and practical applications in urban planning. This article includes interactive visualizations to build intuition about how these models predict human mobility patterns in cities.
 ---
 
-<h2><b>The Art and Science of Estimating Mobility Flows</b></h2>
 
 Predicting how people move, whether through daily routines or large-scale migrations, has been a central part of understanding cities since their inception. At an individual level, movement patterns can be chaotic and unpredictable, however, collectively certain order emerges. For example, the repeated pulse of a city, with people commuting to work roughly at the same time, and commuting back home. Almost like a heart beat. 
 

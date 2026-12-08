@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title: "Probing the Geographic World Model of Llama-3.1-8B"
 description: "Linear probes recover a map of the world from Llama-3.1-8B's residual stream: 750 km median error for world cities, 4.4 km for London neighbourhoods."
 image: /assets/geollm_world_map.png
@@ -7,7 +7,6 @@ permalink: /probing-geographic-world-model/
 excerpt: "Linear probes on Llama-3.1-8B recover a recognisable map of the world from the model's residual stream with median error 750 km for world cities from the name alone, 4.4 km for London neighbourhoods. The error structure is measurable but mostly idiosyncratic: name ambiguity is the largest single predictor and dominates the tails, while direct coverage measures like Wikipedia article length and cross-language name counts don't help with prediction."
 ---
 
-<h2><b>Probing the Geographic World Model of Llama-3.1-8B</b></h2>
 
 In [a previous post](/world-models/) I asked what it would even mean for a model to have
 an internal representation of an environment, and made a rough case that LLMs already do something like this. I wanted to explore this idea further and investigate how much implicit "spatial" knowledge LLMs hold, and whether that implicit knowledge can be extracted.
@@ -141,7 +140,7 @@ Plotting held-out cities at their predicted coordinates, coloured by true
 continent, we can see we do recover a pretty good spatial structure:
 
 <figure>
-  <img src="/assets/geollm_world_map.png" alt="Test-set cities plotted at probe-predicted coordinates versus true coordinates">
+  <img src="/assets/geollm_world_map.webp" width="1600" height="1549" loading="lazy" decoding="async" alt="Test-set cities plotted at probe-predicted coordinates versus true coordinates">
   <figcaption><small><b>Fig. 2.</b> Test-set cities plotted at
   probe-predicted coordinates (bottom) versus true coordinates (top),
   coloured by true continent. Prompt: <code>The city of {name}</code>,
@@ -149,7 +148,7 @@ continent, we can see we do recover a pretty good spatial structure:
 </figure>
 
 <figure>
-  <img src="/assets/geollm_layer_sweep.png" alt="Probe accuracy by layer for three prompt templates">
+  <img src="/assets/geollm_layer_sweep.webp" width="1600" height="600" loading="lazy" decoding="async" alt="Probe accuracy by layer for three prompt templates">
   <figcaption><small><b>Fig. 3.</b> Mean $$R^2$$ over both coordinates
   (left) and median haversine error (right) as a function of layer, for
   the three prompt templates.</small></figcaption>
@@ -180,7 +179,7 @@ median error of **4.4 km** ($$R^2 \approx 0.6$$).
 
 
 <figure>
-  <img src="/assets/geollm_london_map.png" alt="True versus probe-predicted positions of 1,087 Greater London places">
+  <img src="/assets/geollm_london_map.webp" width="1600" height="738" loading="lazy" decoding="async" alt="True versus probe-predicted positions of 1,087 Greater London places">
   <figcaption><small><b>Fig. 4.</b> True (left) versus probe-predicted
   (right) positions of 1,087 Greater London places, coloured by true
   longitude. Median out-of-fold error 4.4 km against a 12.1 km centroid
@@ -235,7 +234,7 @@ The table below shows continents sorted from best to worst median error.
 The CIs are bootstrap intervals on the median.
 
 <figure>
-  <img src="/assets/geollm_bias_map.png" alt="Per-city probe error plotted at true locations">
+  <img src="/assets/geollm_bias_map.webp" width="1600" height="596" loading="lazy" decoding="async" alt="Per-city probe error plotted at true locations">
   <figcaption><small><b>Fig. 5.</b> Per-city out-of-fold probe error at
   true locations, log colour scale. Prompt: <code>The city of
   {name}</code>, layer 22. Arrows show the displacement of two

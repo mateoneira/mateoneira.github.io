@@ -53,6 +53,18 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      math: true
+  - scope:
+      path: ""
+    values:
+      image: /assets/og-default.png
+
 exclude:
   - Gemfile
   - Gemfile.lock

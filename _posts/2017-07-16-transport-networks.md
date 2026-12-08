@@ -1,14 +1,13 @@
 ---
-layout: default
+layout: post
 title: "Network Properties of Transport Systems"
 description: "Interactive centrality maps of the London, New York, Chicago and Santiago metro systems, built as time-weighted graphs from public GTFS data."
-image: /assets/transport_network.gif
+image: /assets/transport_network.png
 permalink: /transport_networks/
 excerpt: Networks that are constrained by some geometry and are embedded in two-or three dimensional space can be thought of as spatial networks. The constraints that space imposes can have important effects on their topological properties and in the processes which take place on them. Here we explore centrality measures of the metro systems of London, New York, Chicago, and Santiago de Chile. The time-weighted graphs were constructed using publicly available GTFS data and visualized using javascript. 
 
 ---
 
-<h2><b>Network Properties of Transport Systems</b></h2>
 
 {% include network.html %} 
 
